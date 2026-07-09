@@ -1,5 +1,6 @@
-<img width="500" style="align-content:center" alt="mouse-php-logo-cropped" src="https://github.com/user-attachments/assets/62dcbf42-a782-4119-b89f-bc661810383b" />
-
+<p align="center">
+  <img width="60%" alt="mouse-php-logo-cropped" src="https://github.com/user-attachments/assets/62dcbf42-a782-4119-b89f-bc661810383b" />
+</p>
 
 # Welcome to the mouse-php Wiki
 
