@@ -14,7 +14,7 @@ We built mouse-php to be weakly opinionated and highly transparent. It comes out
 Before creating your first mouse-php application, you will need to make sure your machine has the following depenencies:
 * **PHP 8.0+**
 * **Curl**
-* **Extensions:** `PDO`, `SQLite3`, `php-sqlite3`, `php-pdo-sqlite`
+* **Extensions:** `PDO`, `SQLite3`, `php-sqlite3`, `php-pdo-sqlite`, `php-pdo-mysql`
 * **Database:** MariaDB or Mysql
 * **Web Server:** A CGI-compatible web server like Apache or NGINX (Recommended for production, not required for local development)
 
@@ -60,7 +60,9 @@ Inside the interactive squeak shell, run the initialization command (Note: This 
     > init
 ```
 
-The `init`begins by cleaning up the project directory, installing composer, and then running the `.env` file generation wizards that will walk you through the process of setting up your application. This will include creating the first application configuration file, the database configuration file, and the deployment configuration file. You will also be asked if you want to run the **authentication scaffolding**. If choose to run this scaffolding it will add the controllers, and models to create and authenticate users. As well as creating the `users` table in the database you created for the project.
+The `init` command begins by cleaning up the project directory and installing composer. It then runs the `.env` file generation wizards that will walk you through setting up your application. This includes creating the first application configuration file, the database configuration file, and the deployment configuration file. 
+
+You will also be asked if you want to run the **authentication scaffolding**. If choose to run this, squeak will automatically add the controllers, and models to create and authenticate users. As well as creating the `users` table in the database you created for the project.
 
 Once the initialization wizard is complete, you now have a fully functional application that you can start developing on and are ready to start the server.
 
