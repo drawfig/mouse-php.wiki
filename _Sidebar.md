@@ -1,6 +1,7 @@
 ### Getting Started
 * [[Home]]
 * [[Quick Start]]
+* [[Why mouse-php]]
 * [[Directory Structure]]
 * [[Your First API Endpoint]]
 
