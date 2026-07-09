@@ -1,6 +1,8 @@
 ### Getting Started
 * [[Home]]
 * [[Quick Start]]
+* [[Directory Structure]]
+* [[Your First API Endpoint]]
 
 ### Core Architecture
 * [[Routing & Requests]]
