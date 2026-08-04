@@ -1,5 +1,3 @@
-# Why mouse-php
-
 When introducing a new framework, the first question is inevitably: Why build something new instead of using an established off-the-shelf option?
 
 The short answer is simple: existing frameworks aren't bad, far from it. For developers needing a "kitchen-sink" solution with massive ecosystem support, tools like Laravel and Symfony are unmatched. mouse-php isn't trying to compete in that arena. Instead, it aims to serve a growing niche in the PHP community that monolithic frameworks struggle to address, not because of poor engineering, but because of the specific trade-offs those frameworks deliberately made.
