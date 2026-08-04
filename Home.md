@@ -31,7 +31,7 @@ A standout feature of the `mouse-php` ecosystem is its integrated development se
 
 To get up and running with mouse-php, check out the quick start guide below, or dive directly into the documentation to understand the core concepts.
 
-* [Installation & Setup](/mouse-php/wiki/Quick-Start)
+* [Installation & Setup](/drawfig/mouse-php/wiki/Quick-Start)
 * [Directory Structure](#)
 * [Your First API Endpoint](#)
 
