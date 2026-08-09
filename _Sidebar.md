@@ -6,12 +6,11 @@
 * [[Your First API Endpoint]]
 
 ### Core Architecture
-* [[Routing & Requests]]
+* [[Request Lifecycle]]
+* [[Routes]]
 * [[Middleware]]
-* [[Controllers]]
-* [[Models]]
-* [[Views]]
-* [[Database]]
+* [[Utilities]]
+* [[Design & Architectural Philosophy]]
 
 ### Tooling
 * [[The Squeak Shell]]
