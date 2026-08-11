@@ -36,7 +36,7 @@ Unlike traditional MVC frameworks that rely on "fat models" and skinny controlle
 * **Controllers** manage business logic, data formatting, and response processing.
 * **Models** act as lightweight, high-speed pipelines for delivering data from external sources (such as databases, microservices, etc.) straight to the controller.
 
-To learn more about the reasoning behind these design choices, head over to the [Lifecycle and Architecture Design page](#). Otherwise, let's build out the API route.
+To learn more about the reasoning behind these design choices, head over to the [Lifecycle and Architecture Design page](/drawfig/mouse-php/wiki/Request-Lifecycle). Otherwise, let's build out the API route.
 
 ## Building the Model
 
@@ -307,4 +307,4 @@ To add routes manually, open `Api_Routes.php` and append an element to the `$ROU
 
 ## Working Route
 
-Congratulations! You have completed your first API endpoint in `mouse-php` and are ready to build out your application. For more details, check out the [Squeak Command Guide](#) and the [Request Lifecycle](#) documentation.
+Congratulations! You have completed your first API endpoint in `mouse-php` and are ready to build out your application. For more details, check out the [Squeak Command Guide](#) and the [Request Lifecycle](/drawfig/mouse-php/wiki/Request-Lifecycle) documentation.
