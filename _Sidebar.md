@@ -7,7 +7,7 @@
 
 ### Core Architecture
 * [[Request Lifecycle]]
-* [[Routes]]
+* [[Routing & mouse RPC Documentation]]
 * [[Middleware]]
 * [[Utilities]]
 * [[Design & Architectural Philosophy]]
