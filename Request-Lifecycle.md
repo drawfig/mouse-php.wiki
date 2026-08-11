@@ -29,7 +29,7 @@ From there, the initialization sequence begins:
 
 ## Routing Engine
 
-Once the application is bootstrapped, the routing engine takes over. Its primary job is to route the request to the proper resource—or kill the request early if the route is invalid, avoiding unneeded resource allocation and wasted compute cycles.
+Once the application is bootstrapped, the routing engine takes over. Its primary job is to route the request to the proper resource, or kill the request early if the route is invalid, avoiding unneeded resource allocation and wasted compute cycles.
 
 The engine executes `load_routing()`, which performs the following steps:
 
@@ -42,7 +42,7 @@ The engine executes `load_routing()`, which performs the following steps:
 ### O(1) Speed & Dynamic Variables
 During route matching, the engine checks for dynamic path elements. For example, if a URI of `/api/user/42` matches the defined route `/api/user/:id:`, the engine extracts this value into the request payload under the `vars` array as `"id" => 42`.
 
-Because mouse-php uses standard PHP associative arrays rather than complex Regular Expressions (Regex) for lookup logic, route matching executes at rapid O(1) speeds—even when parsing dynamic parameters.
+Because mouse-php uses standard PHP associative arrays rather than complex Regular Expressions (Regex) for lookup logic, route matching executes at rapid O(1) speeds, even when parsing dynamic parameters.
 
 For a deeper breakdown of route configuration, see the [Routing Documentation](#).
 
@@ -58,7 +58,7 @@ Once the route is validated, the database is live, and middleware metadata is at
 
 The Middleware Engine determines which middleware modules need to execute for the matched route and manages their output pipeline.
 
-Middleware modules act as generic, reusable guards across endpoints—handling tasks like request validation, rate limiting, or user authentication.
+Middleware modules act as generic, reusable guards across endpoints, handling tasks like request validation, rate limiting, or user authentication.
 
 * **Module Output:** Every middleware module returns a boolean indicating whether the request should proceed or immediately abort.
 
