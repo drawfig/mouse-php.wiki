@@ -9,8 +9,8 @@
 * [[Request Lifecycle]]
 * [[Routing & mouse RPC Documentation]]
 * [[Middleware]]
+* [[Controllers & Models (Inverted MVC)]]
 * [[Utilities]]
-* [[Design & Architectural Philosophy]]
 
 ### Tooling
 * [[The Squeak Shell]]
