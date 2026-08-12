@@ -98,7 +98,7 @@ class User_Model
 
 ## Deferred Database Connection Mechanics
 
-One of the largest performance sinks in traditional web frameworks is initializing database connections prematurely. Frameworks often establish database socket connections during bootstrapping—before checking if the route exists or if the request is valid.
+One of the largest performance sinks in traditional web frameworks is initializing database connections prematurely. Frameworks often establish database socket connections during bootstrapping, before checking if the route exists or if the request is valid.
 
 `mouse-php` defers database initialization until after route matching succeeds:
 
