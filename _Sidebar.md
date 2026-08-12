@@ -14,7 +14,7 @@
 
 ### Tooling
 * [[The Squeak Shell]]
-* [[Commands]]
+* [[Squeak Commands]]
 
 ### Community
 * [[Contribution Guide]]
