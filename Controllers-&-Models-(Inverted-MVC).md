@@ -58,7 +58,7 @@ class User_Controller
 
 `mouse-php` rejects heavy ORM patterns (like Active Record or Data Mappers) that instantiate massive PHP objects for every database row.
 
-Instead, `mouse-php` Models operate as **Pure Query Pipelines**. They consist of explicit SQL statements executed through a lightweight PDO wrapper. This wrapper provides the raw performance of PDO while enforcing structural guardrails against SQL injection: because queries require an explicit `$vals` parameter array, direct variable concatenation into query strings stands out as an obvious defect.
+Instead, `mouse-php` Models operate as **Pure Query Pipelines**. They consist of explicit SQL statements executed through a lightweight PDO wrapper. This wrapper provides the raw performance of PDO while enforcing structural guardrails against SQL injection: because queries require an explicit `$vals` parameter array, direct variable concatenation into query strings stands out as an obvious defect. To learn more about this wrapper and how to use it visit the [Utilities Page](/drawfig/mouse-php/wiki/Utilities).
 
 ### Model Structure Example
 
