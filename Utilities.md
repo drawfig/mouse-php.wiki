@@ -1,4 +1,4 @@
-In `mouse-php`, Utilities are single-purpose, reusable helper classes designed to handle cross-cutting system tasks—such as database query wrapping, environment variable parsing, and SQLite log streaming.
+In `mouse-php`, Utilities are single-purpose, reusable helper classes designed to handle cross-cutting system tasks, such as database query wrapping, environment variable parsing, and SQLite log streaming.
 
 Rather than pulling in heavy third-party vendor dependencies for simple operations, `mouse-php` provides a suite of hyper-optimized core utilities out of the box.
 
@@ -8,7 +8,7 @@ Developers are also encouraged to create **Custom Utilities** for any logic that
 
 The core guideline for code organization in `mouse-php` is simple:
 
->**The Utility Rule:** If a piece of logic (string formatting, token generation, encryption, external API calling) is used—or could be used—in more than one place, it should be extracted into a standalone Utility class in `./core/utilities/`.
+>**The Utility Rule:** If a piece of logic (string formatting, token generation, encryption, external API calling) is used, or could be used, in more than one place, it should be extracted into a standalone Utility class in `./core/utilities/`.
  
 This keeps Controllers thin, Models focused purely on query pipelines, and Middleware focused strictly on request guarding.
 
@@ -56,7 +56,7 @@ $inserted_id = $db->make_query("INSERT", $query, $vals);
  
 ### B. Environment Loader (`Env_Bootstrap.php`)
 
-`mouse-php` includes `vlucas/phpdotenv` out of the box—the single Composer dependency shipped with the core framework.
+`mouse-php` includes `vlucas/phpdotenv` out of the box, the single Composer dependency shipped with the core framework.
 
 During core bootstrapping, the `Env_Bootstrap` utility initializes `Dotenv` to load environment configuration from `./core/{type}.env` into PHP's global environment space based on the current execution context.
 
