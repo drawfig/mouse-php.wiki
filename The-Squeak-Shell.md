@@ -79,6 +79,33 @@ Instead, `squeak` uses guided Terminal UI (TUI) wizards:
 
 Here is an example of creating a protected endpoint using the `add-route` wizard inside `squeak`:
 
+<p align="center">
+<img height="500" alt="1" src="https://github.com/user-attachments/assets/dbab6190-b1d4-4c08-8888-b3e7770f3e2f" />
+</p>
+<p align="center">
+<img width="590" height="105" alt="2" src="https://github.com/user-attachments/assets/7c6df407-a1a5-4a41-a1b1-f950f799b934" />
+</p>
+<p align="center">
+<img width="675" height="93" alt="3" src="https://github.com/user-attachments/assets/f0c65ae0-3233-45ca-95cb-cbeab6960b62" />
+</p>
+<p align="center">
+<img width="582" height="83" alt="4" src="https://github.com/user-attachments/assets/e5d9aad9-12f3-4bd9-9cfa-e0a32875ceb9" />
+</p>
+<p align="center">
+<img width="577" height="67" alt="5" src="https://github.com/user-attachments/assets/098539fb-164e-4011-aceb-c8e624e2030d" />
+</p>
+<p align="center">
+<img width="579" height="125" alt="6" src="https://github.com/user-attachments/assets/18b0976c-b549-4484-b5fe-8ada2987bc7b" />
+</p>
+<p align="center">
+<img width="583" height="85" alt="7" src="https://github.com/user-attachments/assets/ad9fc590-57da-43c0-8ebd-1aee045fd35e" />
+</p>
+
+The route has now been created, run the `show-routes` command to check that it's been added:
+
+<p align="center">
+<img width="845" height="189" alt="8" src="https://github.com/user-attachments/assets/8e42ea07-b807-43bc-93c3-360fb34ec696" />
+</p>
 
 
-In less than 10 seconds, squeak generates the controller file, hooks up the route definition.
+In less than 10 seconds, squeak generates the controller file, and hooks up the route definition.
