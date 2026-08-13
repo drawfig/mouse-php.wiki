@@ -8,7 +8,7 @@ Developers are also encouraged to create **Custom Utilities** for any logic that
 
 The core guideline for code organization in `mouse-php` is simple:
 
->**The Utility Rule:** If a piece of logic (string formatting, token generation, encryption, external API calling) is used, or could be used, in more than one place, it should be extracted into a standalone Utility class in `./core/utilities/`.
+>**The Utility Rule:** If a piece of logic (string formatting, token generation, encryption, external API calling) is used, or could be used, in more than one place, it should be extracted into a standalone Utility class in `./core/utils/`.
  
 This keeps Controllers thin, Models focused purely on query pipelines, and Middleware focused strictly on request guarding.
 
@@ -107,14 +107,14 @@ We recommend using squeak to generate new utility classes automatically by using
 ### Creating Utilities Manually
 
 If you prefer to create a utility manually:
-1. Place your class file in `./core/utilities/`.
+1. Place your class file in `./core/utils/`.
 2. Assign the class to the `namespace utils;` namespace.
 3. Keep methods stateless where possible so they can be invoked cleanly across the application.
 
 #### Example: Custom Token Helper Utility
 
 ```php
-// File: ./core/utilities/Token_Helper.php
+// File: ./core/utils/Token_Helper.php
 namespace utils;
 
 class Token_Helper {
