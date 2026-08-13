@@ -218,7 +218,7 @@ class Middleware_Route_Groups
 
 ## Global Middleware vs. Named Group Middleware
 
-Now that you know how to write a standalone Middleware Module, the next step is wiring it into your application's request pipeline.`mouse-php` provides two ways to attach middleware to request pipelines:
+`mouse-php` provides two ways to attach middleware to request pipelines:
 
 ### Global Middleware (`$GLOBAL_MIDDLEWARE`)
 Any module listed in `$GLOBAL_MIDDLEWARE` runs automatically on every incoming request in the exact array order listed.
