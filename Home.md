@@ -35,6 +35,7 @@ To get up and running with mouse-php, check out the quick start guide below, or 
 * [Why mouse-php?](/drawfig/mouse-php/wiki/Why-mouse-php)
 * [Directory Structure](/drawfig/mouse-php/wiki/Directory-Structure)
 * [Your First API Endpoint](/drawfig/mouse-php/wiki/Your-First-API-Endpoint)
+* [Contributing](/drawfig/mouse-php/wiki/Contribution-Guide)
 
 ## Documentation Directory
 ### Architecture & Core
@@ -46,4 +47,4 @@ To get up and running with mouse-php, check out the quick start guide below, or 
 
 ### Tooling
 * [Using the squeak shell](/drawfig/mouse-php/wiki/The-Squeak-Shell)
-* [Command List](#)
+* [Command List](/drawfig/mouse-php/wiki/Squeak-Commands)
