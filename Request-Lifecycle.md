@@ -44,7 +44,7 @@ During route matching, the engine checks for dynamic path elements. For example,
 
 Because mouse-php uses standard PHP associative arrays rather than complex Regular Expressions (Regex) for lookup logic, route matching executes at rapid O(1) speeds, even when parsing dynamic parameters.
 
-For a deeper breakdown of route configuration, see the [Routing Documentation](#).
+For a deeper breakdown of route configuration, see the [Routing Documentation](/drawfig/mouse-php/wiki/Routing-%26-mouse-RPC-Documentation).
 
 ### Deferred Database Connection
 
@@ -64,7 +64,7 @@ Middleware modules act as generic, reusable guards across endpoints, handling ta
 
 * **Data Injection:** Modules can inject fresh data (e.g., an authenticated user object or validated payload) directly into the request data pipeline for use inside the controller.
 
-To learn more about constructing custom middleware, check out the [Middleware Documentation](#).
+To learn more about constructing custom middleware, check out the [Middleware Documentation](/drawfig/mouse-php/wiki/Middleware).
 
 Once all assigned middleware modules pass successfully and inject their respective state, `mouse-php` initializes the controller.
 
