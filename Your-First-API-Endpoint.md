@@ -307,4 +307,4 @@ To add routes manually, open `Api_Routes.php` and append an element to the `$ROU
 
 ## Working Route
 
-Congratulations! You have completed your first API endpoint in `mouse-php` and are ready to build out your application. For more details, check out the [Squeak Command Guide](#) and the [Request Lifecycle](/drawfig/mouse-php/wiki/Request-Lifecycle) documentation.
+Congratulations! You have completed your first API endpoint in `mouse-php` and are ready to build out your application. For more details, check out the [Squeak Command Guide](/drawfig/mouse-php/wiki/Squeak-Commands) and the [Request Lifecycle](/drawfig/mouse-php/wiki/Request-Lifecycle) documentation.
