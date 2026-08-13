@@ -51,6 +51,9 @@ The `core/` directory houses the core application logic, settings, and routing c
 
 * `controllers/`
 
+    The designated directory for all application model classes.
+* `models/`
+
     The designated directory for all application controller classes.
 * `routes/`
 
