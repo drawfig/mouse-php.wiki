@@ -92,4 +92,4 @@ If you have any questions or need help, reach out to us on our [Discord](https:/
 ## Next Steps
 * [Directory Structure](/drawfig/mouse-php/wiki/Directory-Structure)
 * [Your First API Endpoint](/drawfig/mouse-php/wiki/Your-First-API-Endpoint)
-* [Squeak Commands](#)
+* [Squeak Commands](/drawfig/mouse-php/wiki/Squeak-Commands)
