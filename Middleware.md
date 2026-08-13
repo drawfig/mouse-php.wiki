@@ -73,7 +73,7 @@ The `run()` method serves as the entry point executed by the Middleware Engine. 
 Used when a module only needs to pass or fail a request without injecting state.
 ```php
 return true;  // Pipeline continues
-return false; // Pipeline halts immediately, and throws 500 error
+return false; // Pipeline halts immediately, and throws a 400 error
 ```
 
 ### Option B: Structured Response Array (`array`)
