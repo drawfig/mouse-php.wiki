@@ -67,7 +67,7 @@ Instead, `squeak` uses guided Terminal UI (TUI) wizards:
 | `add-middleware` | Scaffolds a middleware module in `./core/middleware/modules/` implementing the run() contract.                                                                       |
 | `add-utility`    | Scaffolds a helper class in `./core/utilities/` assigned to the `utils` namespace.                                                                                   |
 
-If you'd like to see the full list of commands, check the [Squeak Commands page](#).
+If you'd like to see the full list of commands, check the [Squeak Commands page](/drawfig/mouse-php/wiki/Squeak-Commands).
 
 ## Non-Destructive Safety Rules & Collision Protection
 
