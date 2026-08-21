@@ -103,7 +103,7 @@ While dynamic parameters offer convenience for RESTful URIs, they are not the pr
 │  └─ Direct O(1) hash lookup + unified JSON body payload      │
 └──────────────────────────────────────────────────────────────┘
 ```
->**Client Integration:** To make this pattern effortless on the frontend, an official `mouse-php` JS client library is in development to handle request encoding, routing, and response formatting in a single client-side call.
+>**Client Integration:** You don't need to manually build mRPC packet signatures or Web Crypto abstractions in your frontend codebase. `coby-jack` consumes `mrpc-js` to automatically sign, timestamp, and validate every incoming and outgoing payload. Learn more in [[Client Ecosystem & Integration]].
 
 ## O(1) Array Lookup vs. Regex Routing
 
