@@ -308,3 +308,7 @@ To add routes manually, open `Api_Routes.php` and append an element to the `$ROU
 ## Working Route
 
 Congratulations! You have completed your first API endpoint in `mouse-php` and are ready to build out your application. For more details, check out the [Squeak Command Guide](/drawfig/mouse-php/wiki/Squeak-Commands) and the [Request Lifecycle](/drawfig/mouse-php/wiki/Request-Lifecycle) documentation.
+
+### Calling this from your browser
+
+If you'd like to easily use this API endpoint in your front end such as React, Vue, or Angular we'd recommend using the official `colby-jack` npm package. If you'd like to learn more you can read it in the [[Client Ecosystem & Integration]] section of the docs.
