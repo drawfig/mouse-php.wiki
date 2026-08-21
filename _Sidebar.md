@@ -11,6 +11,7 @@
 * [[Middleware]]
 * [[Controllers & Models (Inverted MVC)]]
 * [[Utilities]]
+* [[Client Ecosystem & Integration]]
 
 ### Tooling
 * [[The Squeak Shell]]
