@@ -90,6 +90,10 @@ If you have any questions or need help, reach out to us on our [Discord](https:/
 ****
 
 ## Next Steps
+### Connecting a Frontend?
+
+While `mouse-php` accepts standard raw JSON over HTTP/WebSockets, the recommended JavaScript client driver is `coby-jack`. It handles mRPC HMAC signing, token storage, and session refresh loops out of the box. See [[Client Ecosystem & Integration]].
+
 * [Directory Structure](/drawfig/mouse-php/wiki/Directory-Structure)
 * [Your First API Endpoint](/drawfig/mouse-php/wiki/Your-First-API-Endpoint)
 * [Squeak Commands](/drawfig/mouse-php/wiki/Squeak-Commands)
