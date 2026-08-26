@@ -244,6 +244,15 @@ Group middleware allows you to bundle related modules together under a shared ke
 
 When a request arrives, the Middleware Engine checks if the URI matches any key in `$GROUPS`. If a match is found, the engine appends those group modules to the route's execution pipeline immediately after global middleware checks pass.
 
+## Securing Routes with Middleware
+To secure a route with an authentication module, add the route to the `security` group in `Middleware_Route_Groups.php` using `squeak`:
+
+```bash
+> add-group-route
+```
+
+Then follow prompts to add the route to the `security` group.
+
 ## Execution Order & Pipeline Summary
 
 When a route is requested, the Middleware Engine evaluates execution in this exact order:
