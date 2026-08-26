@@ -110,9 +110,13 @@ namespace controllers;
 
 class Example_Controller {
     public $REQUEST_DATA;
+    public $RESP;
 
     public function __construct($db, $sqlite, $request_data) {
         $this->REQUEST_DATA = $request_data;
+        if($db !== 1) {
+            $this->RESP = new \utils\Response_Handler();
+        }
     }
 
 }
@@ -126,11 +130,15 @@ namespace controllers;
 
 class Example_Controller {
     public $REQUEST_DATA;
+    public $RESP;
     public $DB;
 
     public function __construct($db, $sqlite, $request_data) {
         $this->REQUEST_DATA = $request_data;
         $this->DB = $db;
+        if($db !== 1) {
+            $this->RESP = new \utils\Response_Handler();
+        }
     }
 
 }
@@ -144,11 +152,15 @@ namespace controllers;
 
 class Example_Controller {
     public $REQUEST_DATA;
+    public $RESP;
     public $DB;
 
     public function __construct($db, $sqlite, $request_data) {
         $this->REQUEST_DATA = $request_data;
         $this->DB = $db;
+        if($db !== 1) {
+            $this->RESP = new \utils\Response_Handler();
+        }
     }
     
     public function get_user() {}
@@ -164,11 +176,15 @@ namespace controllers;
 
 class Example_Controller {
     public $REQUEST_DATA;
+    public $RESP;
     public $DB;
 
     public function __construct($db, $sqlite, $request_data) {
         $this->REQUEST_DATA = $request_data;
         $this->DB = $db;
+        if($db !== 1) {
+            $this->RESP = new \utils\Response_Handler();
+        }
     }
     
     public function get_user() {
@@ -186,11 +202,15 @@ namespace controllers;
 
 class Example_Controller {
     public $REQUEST_DATA;
+    public $RESP;
     public $DB;
 
     public function __construct($db, $sqlite, $request_data) {
         $this->REQUEST_DATA = $request_data;
         $this->DB = $db;
+        if($db !== 1) {
+            $this->RESP = new \utils\Response_Handler();
+        }
     }
     
     public function get_user() {
@@ -211,11 +231,15 @@ namespace controllers;
 
 class Example_Controller {
     public $REQUEST_DATA;
+    public $RESP;
     public $DB;
 
     public function __construct($db, $sqlite, $request_data) {
         $this->REQUEST_DATA = $request_data;
         $this->DB = $db;
+        if($db !== 1) {
+            $this->RESP = new \utils\Response_Handler();
+        }
     }
     
     public function get_user() {
@@ -228,7 +252,7 @@ class Example_Controller {
             
         }
         else {
-            echo json_encode(["api_success" => true, "api_response" => false, "message" => "Database failed to find requested User"]);
+            $this->RESP->send(["api_message" => "Database failed to find requested User"], "Generic", $this->REQUEST_DATA["request_tag"], false, false);
         }
     }
 
@@ -243,11 +267,15 @@ namespace controllers;
 
 class Example_Controller {
     public $REQUEST_DATA;
+    public $RESP;
     public $DB;
 
     public function __construct($db, $sqlite, $request_data) {
         $this->REQUEST_DATA = $request_data;
         $this->DB = $db;
+        if($db !== 1) {
+            $this->RESP = new \utils\Response_Handler();
+        }
     }
     
     public function get_user() {
@@ -259,17 +287,17 @@ class Example_Controller {
         if($user_raw && sizeof($user_raw) > 0) {
             $out = $user_raw[0];
             
-            echo json_encode(["api_success" => true, "api_response" => true, "response" => $out]);
+            $this->RESP->send(["response" => $out], "Generic", $this->REQUEST_DATA["request_tag"], false);
         }
         else {
-            echo json_encode(["api_success" => true, "api_response" => false, "response" => "Database failed to find requested User"]);
+            $this->RESP->send(["api_message" => "Database failed to find requested User"], "Generic", $this->REQUEST_DATA["request_tag"], false, false);
         }
     }
 
 }
 ```
 
-Note: While this inline JSON response works well for a basic tutorial, in production apps you will want to create a helper method to streamline and standardize your JSON responses.
+Note: We are using the `Response_Handler` utility class to format the response. If you'd like to learn more about the Response Handler, check out the [[Response Handler]] documentation.
 
 ## Creating A Route
 
