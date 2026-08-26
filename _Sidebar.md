@@ -11,7 +11,7 @@
 * [[Middleware]]
 * [[Controllers & Models (Inverted MVC)]]
 * [[Utilities]]
-* [[Response Handle]]
+* [[Response Handler]]
 * [[Client Ecosystem & Integration]]
 
 ### Tooling
