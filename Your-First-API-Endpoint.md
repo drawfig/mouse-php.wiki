@@ -326,12 +326,12 @@ namespace routes;
 
 class Api_Routes {
     public $ROUTES = [
-        '/example' => ['class' => 'Example_Controller', 'method' => 'get_user', 'type' => 'POST', 'protected' => false],
+        '/example' => ['class' => 'Example_Controller', 'method' => 'get_user', 'type' => 'POST'],
     ];
 }
 ```
 
-To add routes manually, open `Api_Routes.php` and append an element to the `$ROUTES` array. If you need dynamic URL parameters, wrap them in colons (for example: `/api/user/get/:id:`). The associated array defines the target controller class, execution method, REST verb, and authentication requirement.
+To add routes manually, open `Api_Routes.php` and append an element to the `$ROUTES` array. If you need dynamic URL parameters, wrap them in colons (for example: `/api/user/get/:id:`). The associated array defines the target controller class, execution method, and REST verb.
 
 ## Working Route
 
